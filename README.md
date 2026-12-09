@@ -43,13 +43,13 @@ Paste the matching line into your executor and run it.
 Boss, NPC, Quest, Objective farm:
 
 ```lua
-loadstring(game:HttpGet("PASTE_HUB_URL_HERE"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Saint0-0/Exulus/main/dist/obfuscated/Exulus.luau"))()
 ```
 
 Gyakusatsu farm:
 
 ```lua
-loadstring(game:HttpGet("PASTE_GYAKUSATSU_URL_HERE"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Saint0-0/Exulus/main/dist/obfuscated/Exulus-Gyakusatsu.luau"))()
 ```
 
 If you want it on every join, put the same line in your executor's autoexec folder. The script returns before it builds anything unless you are in Ro Ghoul (place id check), so it is safe to leave there while you play other games.
