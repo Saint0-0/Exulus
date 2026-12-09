@@ -36,7 +36,7 @@ The lean build is the one most people want. It allies every player in the server
 
 The build is developed and tested on Real. Any executor that exposes the functions above should run it, but only Real has been through a full test here.
 
-## Installation
+## Scripts
 
 Paste the matching line into your executor and run it.
 
