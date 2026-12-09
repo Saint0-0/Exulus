@@ -2,8 +2,9 @@
 !.gitignore
 !.gitattributes
 !README.md
-!Exulus.luau
-!Exulus-Gyakusatsu.luau
 !assets/
 !assets/*.png
 !assets/*.avif
+!dist/
+!dist/obfuscated/
+!dist/obfuscated/*.luau
