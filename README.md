@@ -31,7 +31,7 @@ The lean build is the one most people want. It allies every player in the server
 
 - Ro Ghoul.
 - An executor with `loadstring`, `game:HttpGet`, `readfile`, `writefile`, `isfile`, `isfolder` and `makefolder`.
-- `request` (or `http_request`) if you want Discord reports.
+- `request` (or `http_request`) if you want Discord reports via webhooks and shiet.
 - `setclipboard` if you want the copy buttons to work. Everything else still runs without it.
 
 The build is developed and tested on Real. Any executor that exposes the functions above should run it, but only Real has been through a full test here.
