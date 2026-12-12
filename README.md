@@ -25,8 +25,6 @@ Two scripts in this release. They are independent, so using one does not load th
 | **Exulus** | 12 | The base map. Farm, priorities, smart farm, smart farm configs, combat, roster, bot farm, ESP, stats, objectives, misc, settings |
 | **Exulus: Gyakusatsu** | 4 | The Gyakusatsu event: farm toggle, hop, standing spots, skills, hearts, reports |
 
-The lean build is the one most people want. It allies every player in the server, so two Exulus users cant kill each other
-
 ## Requirements
 
 - Ro Ghoul.
