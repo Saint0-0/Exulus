@@ -6,7 +6,7 @@
 
 A Ro Ghoul automation suite.
 
-Version 0.3.46
+Version 0.3.60
 
 </div>
 
@@ -30,7 +30,8 @@ The lean build is the one most people want. It allies every player in the server
 ## Requirements
 
 - Ro Ghoul.
-- An executor with `loadstring`, `game:HttpGet`, `readfile`, `writefile`, `isfile`, `isfolder` and `makefolder`.
+- An executor with `loadstring`, `readfile`, `writefile`, `isfile`, `isfolder` and `makefolder`.
+- Aetheris is downloaded at load, so one of `game:HttpGet`, `request` or `http_request` must work.
 - `request` (or `http_request`) if you want Discord reports via webhooks and shiet.
 - `setclipboard` if you want the copy buttons to work. Everything else still runs without it.
 
