@@ -1,0 +1,10 @@
+{
+    "Id":  "script:infinite-yield",
+    "Kind":  "script",
+    "Name":  "Infinite Yield",
+    "Version":  "1.0.0",
+    "Author":  "EdgeIY",
+    "Description":  "Infinite Yield universal admin script by EdgeIY.",
+    "Universal":  true,
+    "Code":  "loadstring(game:HttpGet(\"https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source\"))()"
+}
