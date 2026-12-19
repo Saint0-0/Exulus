@@ -4,6 +4,9 @@
     "configs":  [
                     {
                         "file":  "plugins/kajiri.json"
+                    },
+                    {
+                        "file":  "scripts/infinite-yield.json"
                     }
                 ]
 }
