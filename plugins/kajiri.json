@@ -3,7 +3,8 @@
     "Kind":  "plugin",
     "Name":  "Kajiri",
     "Version":  "1.0.0",
-    "Author":  "Saint",
+    "Author":  "⚔️Saint",
+    "Verified":  true,
     "Description":  "Kajiri\u0027s Aetheris settings and 7 boss smart-farm spots (36 cheese, 36 safe) for Ro Ghoul.",
     "GameIds":  [
                     914010731
