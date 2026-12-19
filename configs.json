@@ -1,0 +1,9 @@
+{
+    "version":  1,
+    "updated":  "2026-12-19",
+    "configs":  [
+                    {
+                        "file":  "plugins/kajiri.json"
+                    }
+                ]
+}
