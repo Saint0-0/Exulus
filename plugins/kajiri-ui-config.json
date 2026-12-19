@@ -10,24 +10,25 @@
         914010731
     ],
     "Config": {
+        "_theme": "Carmine",
+        "Behaviour.Confirm On Close": true,
+        "Behaviour.Minimize UI": "RightControl",
+        "Behaviour.Spinning Animations": true,
+        "Compact Mode.RadioButtonGroup": "Auto",
+        "Interface.Auto Mask User/Display Name": true,
+        "Interface.Font": [
+            "rbxassetid://12187365364"
+        ],
+        "Interface.Locale": [
+            "en"
+        ],
         "Interface.Top activity bar": true,
-        "UI": {
-            "Theme": "Carmine",
-            "UIScale": 1,
-            "Font": "rbxassetid://12187365364",
-            "Locale": "en",
-            "MaskDisplayName": true,
-            "CompactMode": "auto",
-            "SpinsEnabled": true,
-            "ConfirmClose": true,
-            "MinimizeKey": "RightControl",
-            "PillPosition": "right",
-            "AuroraEnabled": true,
-            "AuroraTransparency": 0.94,
-            "WallpaperTransparency": 0.96,
-            "Volume": 1,
-            "WindowWallpaperEnabled": false,
-            "ContentWallpaperEnabled": false
-        }
+        "Interface.UI Scale": 100,
+        "Minimize Pill.RadioButtonGroup": "Right",
+        "Visuals.Aurora Background": true,
+        "Visuals.Aurora Transparency": 94,
+        "Visuals.RadioButtonGroup": "Off",
+        "Visuals.UI Volume": 100,
+        "Visuals.Wallpaper Transparency": 96
     }
 }
