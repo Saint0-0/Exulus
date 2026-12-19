@@ -6,6 +6,9 @@
                         "file":  "plugins/kajiri.json"
                     },
                     {
+                        "file":  "plugins/kajiri-ui-config.json"
+                    },
+                    {
                         "file":  "scripts/infinite-yield.json"
                     }
                 ]

@@ -1,0 +1,33 @@
+{
+    "Id": "plugin:kajiri-ui-config",
+    "Kind": "plugin",
+    "Name": "Kajiri UI Config",
+    "Version": "1.0.0",
+    "Author": "⚔️Saint",
+    "Verified": true,
+    "Description": "Kajiri's Aetheris UI settings (Carmine theme, interface, compact mode, behaviour and visuals) for Ro Ghoul.",
+    "GameIds": [
+        914010731
+    ],
+    "Config": {
+        "Interface.Top activity bar": true,
+        "UI": {
+            "Theme": "Carmine",
+            "UIScale": 1,
+            "Font": "rbxassetid://12187365364",
+            "Locale": "en",
+            "MaskDisplayName": true,
+            "CompactMode": "auto",
+            "SpinsEnabled": true,
+            "ConfirmClose": true,
+            "MinimizeKey": "RightControl",
+            "PillPosition": "right",
+            "AuroraEnabled": true,
+            "AuroraTransparency": 0.94,
+            "WallpaperTransparency": 0.96,
+            "Volume": 1,
+            "WindowWallpaperEnabled": false,
+            "ContentWallpaperEnabled": false
+        }
+    }
+}
