@@ -1,0 +1,641 @@
+{
+    "Id":  "plugin:kajiri",
+    "Kind":  "plugin",
+    "Name":  "Kajiri",
+    "Version":  "1.0.0",
+    "Author":  "Saint",
+    "Description":  "Kajiri\u0027s Aetheris settings and 7 boss smart-farm spots (36 cheese, 36 safe) for Ro Ghoul.",
+    "GameIds":  [
+                    914010731
+                ],
+    "Config":  {
+                   "Boss fight.Block gap (s)":  0.8,
+                   "Boss fight.Block hold (s)":  1.4,
+                   "Boss fight.Block instead of dodge":  false,
+                   "Boss fight.Boss evade":  false,
+                   "Boss fight.Learn wind-ups":  true,
+                   "Boss.Boss Time Limit (s)":  300,
+                   "Boss.Bosses":  [
+                                       "Nishiki Nishio",
+                                       "Koutarou Amon",
+                                       "Eto Yoshimura",
+                                       "Young Eto Yoshimura",
+                                       "Touka Kirishima",
+                                       "Kishou Arima",
+                                       "CEO",
+                                       "Fighter"
+                                   ],
+                   "Bosses to smart farm.arimaStages":  [
+                                                            "both"
+                                                        ],
+                   "Bosses to smart farm.smartBosses":  [
+                                                            "Nishiki Nishio",
+                                                            "Koutarou Amon",
+                                                            "Eto Yoshimura",
+                                                            "Young Eto Yoshimura",
+                                                            "Touka Kirishima",
+                                                            "Kishou Arima",
+                                                            "CEO",
+                                                            "Fighter"
+                                                        ],
+                   "Bosses to smart farm.smartEnabled":  true,
+                   "Copy and platform.platformSize":  500,
+                   "Copy and platform.platformX":  -109,
+                   "Copy and platform.platformY":  61,
+                   "Copy and platform.platformZ":  -1396,
+                   "Corpse Collection.Attack Guard":  0.1,
+                   "Corpse Collection.Click Retries":  2,
+                   "Corpse Collection.Collection Mode":  [
+                                                             "Remote"
+                                                         ],
+                   "Corpse Collection.Linger After Click":  1.2,
+                   "Corpse Collection.Stop Collect Animation":  true,
+                   "Corpse Collection.Wait Before Click":  0.1,
+                   "Defence.blockBoss":  false,
+                   "Defence.blockGap":  0.8,
+                   "Defence.blockHold":  1.4,
+                   "Farm priorities.priorityBosses":  10,
+                   "Farm priorities.priorityNpcs":  1,
+                   "Farm priorities.priorityQuest":  8,
+                   "Farm.Camera Lock":  true,
+                   "Farm.Consume Corpses":  true,
+                   "Farm.NPC Kinds":  [
+                                          "Aogiri"
+                                      ],
+                   "Farm.Reputation quest":  true,
+                   "Highlights.cheeseColor":  [
+                                                  255,
+                                                  150,
+                                                  40,
+                                                  255
+                                              ],
+                   "Highlights.emergencyColor":  [
+                                                     255,
+                                                     70,
+                                                     90,
+                                                     255
+                                                 ],
+                   "Highlights.emergencyFight":  false,
+                   "Highlights.emergencyRadius":  30,
+                   "Highlights.safeColor":  [
+                                                70,
+                                                200,
+                                                255,
+                                                255
+                                            ],
+                   "Lure and route.aerialLure":  true,
+                   "Lure and route.cheeseRadius":  12,
+                   "Lure and route.lureSpeed":  55,
+                   "Lure and route.normalAfter":  3,
+                   "Lure and route.reaggroTries":  3,
+                   "Lure and route.relureTries":  5,
+                   "Lure and route.safeSpeed":  120,
+                   "Lure and route.useRoute":  false,
+                   "Lure and route.waitAtCheese":  100,
+                   "Mask \u0026 Arata.Auto Arata":  false,
+                   "Mask \u0026 Arata.Auto Mask":  true,
+                   "Mask \u0026 Arata.Cycle Arata":  false,
+                   "Mask \u0026 Arata.Recharge At Stamina":  10,
+                   "Moves.Boss Moves":  [
+                                            "F"
+                                        ],
+                   "Moves.Boss Moves#2":  [
+                                              "F"
+                                          ],
+                   "Moves.Boss Moves#3":  [
+                                              "F"
+                                          ],
+                   "Moves.Boss Moves#4":  [
+                                              "F"
+                                          ],
+                   "Moves.Boss Moves#5":  [
+                                              "F"
+                                          ],
+                   "Moves.Boss Moves#6":  [
+                                              "F"
+                                          ],
+                   "Moves.Boss Moves#7":  [
+                                              "F"
+                                          ],
+                   "Moves.NPC Moves":  [
+                                           "Mouse1"
+                                       ],
+                   "Moves.NPC Moves#2":  [
+                                             "Mouse1"
+                                         ],
+                   "Moves.NPC Moves#3":  [
+                                             "Mouse1"
+                                         ],
+                   "Moves.NPC Moves#4":  [
+                                             "Mouse1"
+                                         ],
+                   "Moves.NPC Moves#5":  [
+                                             "Mouse1"
+                                         ],
+                   "Moves.NPC Moves#6":  [
+                                             "Mouse1"
+                                         ],
+                   "Moves.NPC Moves#7":  [
+                                             "Mouse1"
+                                         ],
+                   "Moves.Quinque Stage":  [
+                                               "One"
+                                           ],
+                   "Moves.smartMoveSet":  [
+                                              "F"
+                                          ],
+                   "Performance.Quiet combat VFX":  true,
+                   "Performance.Reduce combat effects":  true,
+                   "Positioning.Boss Distance":  5,
+                   "Positioning.Boss Position":  [
+                                                     "Orbit"
+                                                 ],
+                   "Positioning.Distance":  5,
+                   "Positioning.Follow Speed":  15,
+                   "Positioning.Height Offset":  0,
+                   "Positioning.NPC Position":  [
+                                                    "Behind"
+                                                ],
+                   "Positioning.Orbit Speed":  4.5,
+                   "Positioning.Tween Speed":  150,
+                   "Survival.Boss Fail-Safe":  false,
+                   "Survival.Max Deaths":  3,
+                   "Survival.Resume At %":  80,
+                   "Survival.Retreat Below %":  30,
+                   "Survival.Retreat when low":  false,
+                   "Spots":  {
+                                 "CEO":  {
+                                             "cheese":  {
+                                                            "x":  -668.79998779297,
+                                                            "y":  66.199996948242,
+                                                            "z":  718.20001220703
+                                                        },
+                                             "cheeses":  [
+                                                             {
+                                                                 "x":  -668.79998779297,
+                                                                 "y":  66.199996948242,
+                                                                 "z":  718.20001220703
+                                                             }
+                                                         ],
+                                             "safe":  {
+                                                          "x":  -586,
+                                                          "y":  64.699996948242,
+                                                          "z":  717.90002441406
+                                                      },
+                                             "safes":  [
+                                                           {
+                                                               "x":  -586,
+                                                               "y":  64.699996948242,
+                                                               "z":  717.90002441406
+                                                           }
+                                                       ]
+                                         },
+                                 "Eto Yoshimura":  {
+                                                       "cheese":  {
+                                                                      "x":  -229.24186706543,
+                                                                      "y":  64.749992370605,
+                                                                      "z":  -1421.6346435547
+                                                                  },
+                                                       "cheeses":  [
+                                                                       {
+                                                                           "x":  -229.24186706543,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -1421.6346435547
+                                                                       },
+                                                                       {
+                                                                           "x":  -226.3729095459,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  780.05340576172
+                                                                       },
+                                                                       {
+                                                                           "x":  -1047.9888916016,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -848.12445068359
+                                                                       },
+                                                                       {
+                                                                           "x":  -448.08767700195,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -388.96823120117
+                                                                       },
+                                                                       {
+                                                                           "x":  -1852.3414306641,
+                                                                           "y":  65.749992370605,
+                                                                           "z":  -494.36837768555
+                                                                       }
+                                                                   ],
+                                                       "safe":  {
+                                                                    "x":  19.772338867188,
+                                                                    "y":  54.099998474121,
+                                                                    "z":  789.85931396484
+                                                                },
+                                                       "safes":  [
+                                                                     {
+                                                                         "x":  19.772338867188,
+                                                                         "y":  54.099998474121,
+                                                                         "z":  789.85931396484
+                                                                     },
+                                                                     {
+                                                                         "x":  10.225769042969,
+                                                                         "y":  58.099998474121,
+                                                                         "z":  -1415.990234375
+                                                                     },
+                                                                     {
+                                                                         "x":  -800.66833496094,
+                                                                         "y":  60.099998474121,
+                                                                         "z":  -860.44714355469
+                                                                     },
+                                                                     {
+                                                                         "x":  -440.44952392578,
+                                                                         "y":  58.099998474121,
+                                                                         "z":  -635.14562988281
+                                                                     },
+                                                                     {
+                                                                         "x":  -2079.0864257813,
+                                                                         "y":  58.099998474121,
+                                                                         "z":  -553.13665771484
+                                                                     }
+                                                                 ]
+                                                   },
+                                 "Kishou Arima":  {
+                                                      "cheese":  {
+                                                                     "x":  -1047.9888916016,
+                                                                     "y":  64.749992370606,
+                                                                     "z":  -848.12445068359
+                                                                 },
+                                                      "cheeses":  [
+                                                                      {
+                                                                          "x":  -1047.9888916016,
+                                                                          "y":  64.749992370606,
+                                                                          "z":  -848.12445068359
+                                                                      },
+                                                                      {
+                                                                          "x":  -229.24186706543,
+                                                                          "y":  64.749992370605,
+                                                                          "z":  -1421.6346435547
+                                                                      },
+                                                                      {
+                                                                          "x":  -226.3729095459,
+                                                                          "y":  64.749992370605,
+                                                                          "z":  780.05340576172
+                                                                      },
+                                                                      {
+                                                                          "x":  -2002.9677734375,
+                                                                          "y":  64.673286437988,
+                                                                          "z":  -311.5676574707
+                                                                      },
+                                                                      {
+                                                                          "x":  -1084.1423339844,
+                                                                          "y":  65.130172729492,
+                                                                          "z":  -307.59045410156
+                                                                      },
+                                                                      {
+                                                                          "x":  -458.78768920898,
+                                                                          "y":  64.749984741211,
+                                                                          "z":  -306.22299194336
+                                                                      }
+                                                                  ],
+                                                      "safe":  {
+                                                                   "x":  -806.44348144531,
+                                                                   "y":  58.099998474121,
+                                                                   "z":  -861.75524902344
+                                                               },
+                                                      "safes":  [
+                                                                    {
+                                                                        "x":  -806.44348144531,
+                                                                        "y":  58.099998474121,
+                                                                        "z":  -861.75524902344
+                                                                    },
+                                                                    {
+                                                                        "x":  16.82985496521,
+                                                                        "y":  58.099998474121,
+                                                                        "z":  -1411.5104980469
+                                                                    },
+                                                                    {
+                                                                        "x":  19.47038269043,
+                                                                        "y":  54.099998474121,
+                                                                        "z":  785.88201904297
+                                                                    },
+                                                                    {
+                                                                        "x":  -2228.0344238281,
+                                                                        "y":  58.099998474121,
+                                                                        "z":  -308.87173461914
+                                                                    },
+                                                                    {
+                                                                        "x":  -837.4208984375,
+                                                                        "y":  58.099998474121,
+                                                                        "z":  -303.07958984375
+                                                                    },
+                                                                    {
+                                                                        "x":  -452.42010498047,
+                                                                        "y":  58.099998474121,
+                                                                        "z":  -59.473602294922
+                                                                    }
+                                                                ]
+                                                  },
+                                 "Koutarou Amon":  {
+                                                       "cheese":  {
+                                                                      "x":  -1084.1423339844,
+                                                                      "y":  65.130172729492,
+                                                                      "z":  -307.59045410156
+                                                                  },
+                                                       "cheeses":  [
+                                                                       {
+                                                                           "x":  -1084.1423339844,
+                                                                           "y":  65.130172729492,
+                                                                           "z":  -307.59045410156
+                                                                       },
+                                                                       {
+                                                                           "x":  -1047.9888916016,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -848.12445068359
+                                                                       },
+                                                                       {
+                                                                           "x":  -448.08767700195,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -388.96823120117
+                                                                       },
+                                                                       {
+                                                                           "x":  -310.55200195312,
+                                                                           "y":  64.749870300293,
+                                                                           "z":  582.11334228516
+                                                                       },
+                                                                       {
+                                                                           "x":  -1852.3414306641,
+                                                                           "y":  65.749992370605,
+                                                                           "z":  -494.36837768555
+                                                                       },
+                                                                       {
+                                                                           "x":  -229.24186706543,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -1421.6346435547
+                                                                       }
+                                                                   ],
+                                                       "safe":  {
+                                                                    "x":  -942.59997558594,
+                                                                    "y":  65.699996948242,
+                                                                    "z":  -300.10000610352
+                                                                },
+                                                       "safes":  [
+                                                                     {
+                                                                         "x":  -942.59997558594,
+                                                                         "y":  65.699996948242,
+                                                                         "z":  -300.10000610352
+                                                                     },
+                                                                     {
+                                                                         "x":  -439.76779174805,
+                                                                         "y":  61.099998474121,
+                                                                         "z":  -627.96624755859
+                                                                     },
+                                                                     {
+                                                                         "x":  -818.72155761719,
+                                                                         "y":  64.749992370605,
+                                                                         "z":  -851.87176513672
+                                                                     },
+                                                                     {
+                                                                         "x":  -2079.0864257812,
+                                                                         "y":  61.099998474121,
+                                                                         "z":  -553.13665771484
+                                                                     },
+                                                                     {
+                                                                         "x":  -308.63037109375,
+                                                                         "y":  64.714515686035,
+                                                                         "z":  349.13513183594
+                                                                     },
+                                                                     {
+                                                                         "x":  15.517059326172,
+                                                                         "y":  61.099998474121,
+                                                                         "z":  -1416.0073242188
+                                                                     }
+                                                                 ]
+                                                   },
+                                 "Nishiki Nishio":  {
+                                                        "cheese":  {
+                                                                       "x":  -1084.1423339844,
+                                                                       "y":  65.130172729492,
+                                                                       "z":  -307.59045410156
+                                                                   },
+                                                        "cheeses":  [
+                                                                        {
+                                                                            "x":  -1084.1423339844,
+                                                                            "y":  65.130172729492,
+                                                                            "z":  -307.59045410156
+                                                                        },
+                                                                        {
+                                                                            "x":  -448.08767700195,
+                                                                            "y":  64.749992370605,
+                                                                            "z":  -388.96823120117
+                                                                        },
+                                                                        {
+                                                                            "x":  -1047.9888916016,
+                                                                            "y":  64.749992370605,
+                                                                            "z":  -848.12445068359
+                                                                        },
+                                                                        {
+                                                                            "x":  -276.03948974609,
+                                                                            "y":  64.749984741211,
+                                                                            "z":  -1318.4577636719
+                                                                        },
+                                                                        {
+                                                                            "x":  -310.55200195312,
+                                                                            "y":  64.749870300293,
+                                                                            "z":  582.11334228516
+                                                                        },
+                                                                        {
+                                                                            "x":  -1852.3414306641,
+                                                                            "y":  65.749992370605,
+                                                                            "z":  -494.36837768555
+                                                                        }
+                                                                    ],
+                                                        "safe":  {
+                                                                     "x":  -273.27481079102,
+                                                                     "y":  64.749992370605,
+                                                                     "z":  -1172.4969482422
+                                                                 },
+                                                        "safes":  [
+                                                                      {
+                                                                          "x":  -273.27481079102,
+                                                                          "y":  64.749992370605,
+                                                                          "z":  -1172.4969482422
+                                                                      },
+                                                                      {
+                                                                          "x":  -1984.1204833984,
+                                                                          "y":  61.099998474121,
+                                                                          "z":  -554.15972900391
+                                                                      },
+                                                                      {
+                                                                          "x":  -441.21716308594,
+                                                                          "y":  64.749992370605,
+                                                                          "z":  -551.24731445312
+                                                                      },
+                                                                      {
+                                                                          "x":  -848.84271240234,
+                                                                          "y":  65.749992370605,
+                                                                          "z":  -313.9162902832
+                                                                      },
+                                                                      {
+                                                                          "x":  -818.72155761719,
+                                                                          "y":  64.749992370605,
+                                                                          "z":  -851.87176513672
+                                                                      },
+                                                                      {
+                                                                          "x":  -308.63037109375,
+                                                                          "y":  64.714515686035,
+                                                                          "z":  349.13513183594
+                                                                      }
+                                                                  ]
+                                                    },
+                                 "Touka Kirishima":  {
+                                                         "cheese":  {
+                                                                        "x":  -1084.1423339844,
+                                                                        "y":  65.130172729492,
+                                                                        "z":  -307.59045410156
+                                                                    },
+                                                         "cheeses":  [
+                                                                         {
+                                                                             "x":  -1084.1423339844,
+                                                                             "y":  65.130172729492,
+                                                                             "z":  -307.59045410156
+                                                                         },
+                                                                         {
+                                                                             "x":  -665.76300048828,
+                                                                             "y":  64.749870300293,
+                                                                             "z":  759.77722167969
+                                                                         },
+                                                                         {
+                                                                             "x":  -1047.9888916016,
+                                                                             "y":  64.749992370605,
+                                                                             "z":  -848.12445068359
+                                                                         },
+                                                                         {
+                                                                             "x":  -276.03948974609,
+                                                                             "y":  64.749984741211,
+                                                                             "z":  -1318.4577636719
+                                                                         },
+                                                                         {
+                                                                             "x":  -448.08767700195,
+                                                                             "y":  64.749992370605,
+                                                                             "z":  -388.96823120117
+                                                                         },
+                                                                         {
+                                                                             "x":  -1852.3414306641,
+                                                                             "y":  65.749992370605,
+                                                                             "z":  -494.36837768555
+                                                                         }
+                                                                     ],
+                                                         "safe":  {
+                                                                      "x":  -890.21282958984,
+                                                                      "y":  66.499870300293,
+                                                                      "z":  761.59295654297
+                                                                  },
+                                                         "safes":  [
+                                                                       {
+                                                                           "x":  -890.21282958984,
+                                                                           "y":  66.499870300293,
+                                                                           "z":  761.59295654297
+                                                                       },
+                                                                       {
+                                                                           "x":  -818.72155761719,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -851.87176513672
+                                                                       },
+                                                                       {
+                                                                           "x":  -272.31240844727,
+                                                                           "y":  64.749992370605,
+                                                                           "z":  -1085.8439941406
+                                                                       },
+                                                                       {
+                                                                           "x":  -848.84271240234,
+                                                                           "y":  65.749992370605,
+                                                                           "z":  -313.9162902832
+                                                                       },
+                                                                       {
+                                                                           "x":  -2041.5446777344,
+                                                                           "y":  61.099998474121,
+                                                                           "z":  -582.07202148438
+                                                                       },
+                                                                       {
+                                                                           "x":  -440.44952392578,
+                                                                           "y":  61.099998474121,
+                                                                           "z":  -635.14562988281
+                                                                       }
+                                                                   ]
+                                                     },
+                                 "Young Eto Yoshimura":  {
+                                                             "cheese":  {
+                                                                            "x":  -1047.9888916016,
+                                                                            "y":  64.749992370606,
+                                                                            "z":  -848.12445068359
+                                                                        },
+                                                             "cheeses":  [
+                                                                             {
+                                                                                 "x":  -1047.9888916016,
+                                                                                 "y":  64.749992370606,
+                                                                                 "z":  -848.12445068359
+                                                                             },
+                                                                             {
+                                                                                 "x":  -229.24186706543,
+                                                                                 "y":  64.749992370605,
+                                                                                 "z":  -1421.6346435547
+                                                                             },
+                                                                             {
+                                                                                 "x":  -226.3729095459,
+                                                                                 "y":  64.749992370605,
+                                                                                 "z":  780.05340576172
+                                                                             },
+                                                                             {
+                                                                                 "x":  -1852.3414306641,
+                                                                                 "y":  65.749992370605,
+                                                                                 "z":  -494.36837768555
+                                                                             },
+                                                                             {
+                                                                                 "x":  -1084.1423339844,
+                                                                                 "y":  65.130172729492,
+                                                                                 "z":  -307.59045410156
+                                                                             },
+                                                                             {
+                                                                                 "x":  -458.78768920898,
+                                                                                 "y":  64.749984741211,
+                                                                                 "z":  -306.22299194336
+                                                                             }
+                                                                         ],
+                                                             "safe":  {
+                                                                          "x":  -765.55493164062,
+                                                                          "y":  64.749992370605,
+                                                                          "z":  -862.75213623047
+                                                                      },
+                                                             "safes":  [
+                                                                           {
+                                                                               "x":  -765.55493164062,
+                                                                               "y":  64.749992370605,
+                                                                               "z":  -862.75213623047
+                                                                           },
+                                                                           {
+                                                                               "x":  55.616535186768,
+                                                                               "y":  64.749992370605,
+                                                                               "z":  -1416.1243896484
+                                                                           },
+                                                                           {
+                                                                               "x":  57.200351715088,
+                                                                               "y":  64.749992370605,
+                                                                               "z":  785.60327148438
+                                                                           },
+                                                                           {
+                                                                               "x":  -2104.287109375,
+                                                                               "y":  61.099998474121,
+                                                                               "z":  -564.79052734375
+                                                                           },
+                                                                           {
+                                                                               "x":  -816.51629638672,
+                                                                               "y":  65.749992370605,
+                                                                               "z":  -306.25543212891
+                                                                           },
+                                                                           {
+                                                                               "x":  -454.14837646484,
+                                                                               "y":  56.749992370606,
+                                                                               "z":  -26.425634384155
+                                                                           }
+                                                                       ]
+                                                         }
+                             }
+               }
+}
