@@ -2,7 +2,7 @@
     "Id": "plugin:kajiri-ui-config",
     "Kind": "plugin",
     "Name": "Kajiri UI Config",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Author": "⚔️Saint",
     "Verified": true,
     "Description": "Kajiri's Aetheris UI settings (Carmine theme, interface, compact mode, behaviour and visuals) for Ro Ghoul.",
