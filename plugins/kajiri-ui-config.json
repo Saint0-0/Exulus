@@ -24,6 +24,7 @@
         ],
         "Interface.Top activity bar": true,
         "Interface.UI Scale": 100,
+        "Lure and route.waitAtCheese": 200,
         "Minimize Pill.RadioButtonGroup": "Right",
         "Visuals.Aurora Background": true,
         "Visuals.Aurora Transparency": 94,

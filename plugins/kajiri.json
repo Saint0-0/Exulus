@@ -92,7 +92,7 @@
                    "Lure and route.relureTries":  5,
                    "Lure and route.safeSpeed":  120,
                    "Lure and route.useRoute":  false,
-                   "Lure and route.waitAtCheese":  100,
+                   "Lure and route.waitAtCheese":  200,
                    "Mask \u0026 Arata.Auto Arata":  false,
                    "Mask \u0026 Arata.Auto Mask":  true,
                    "Mask \u0026 Arata.Cycle Arata":  false,
