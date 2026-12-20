@@ -2,19 +2,132 @@
     "Id": "plugin:kajiri-ui-config",
     "Kind": "plugin",
     "Name": "Kajiri UI Config",
-    "Version": "1.0.1",
+    "Version": "1.0.2",
     "Author": "⚔️Saint",
     "Verified": true,
-    "Description": "Kajiri's Aetheris UI settings (Carmine theme, interface, compact mode, behaviour and visuals) for Ro Ghoul.",
+    "Description": "Kajiri's saved Aetheris settings (Carmine theme, interface, behaviour, visuals, farm, combat, ESP and more) for Ro Ghoul, with Wait at cheese set to 200 s.",
     "GameIds": [
         914010731
     ],
     "Config": {
         "_theme": "Carmine",
+        "Admin detection.Admin player IDs": "",
+        "Admin detection.Hop when an admin joins": false,
         "Behaviour.Confirm On Close": true,
         "Behaviour.Minimize UI": "RightControl",
+        "Behaviour.Page Animations": true,
         "Behaviour.Spinning Animations": true,
+        "Boss fight.Block gap (s)": 0.8,
+        "Boss fight.Block hold (s)": 1.4,
+        "Boss fight.Block instead of dodge": false,
+        "Boss fight.Boss evade": false,
+        "Boss fight.Learn wind-ups": true,
+        "Boss.Boss Time Limit (s)": 300,
+        "Boss.Bosses": [
+            "Nishiki Nishio",
+            "Koutarou Amon",
+            "Eto Yoshimura",
+            "Young Eto Yoshimura",
+            "Touka Kirishima",
+            "Kishou Arima",
+            "CEO",
+            "Fighter"
+        ],
+        "Bosses to smart farm.arimaStages": [
+            "both"
+        ],
+        "Bosses to smart farm.smartBosses": [
+            "Nishiki Nishio",
+            "Koutarou Amon",
+            "Eto Yoshimura",
+            "Young Eto Yoshimura",
+            "Touka Kirishima",
+            "Kishou Arima",
+            "CEO",
+            "Fighter"
+        ],
+        "Bosses to smart farm.smartEnabled": true,
+        "Bot farm.Bot farm mode": false,
+        "Bot farm.Hunter radius (studs)": 45,
+        "Bot farm.Hunter retry (s)": 1.5,
+        "Bot farm.RadioButtonGroup": "Prey (alt account)",
+        "Box.Box Color": [
+            124,
+            196,
+            255,
+            255
+        ],
+        "Box.Box Enabled": true,
+        "Box.Box Fill": true,
+        "Box.Box Fill Transparency": 1,
+        "Box.Box Style": [
+            "Corners"
+        ],
+        "Box.Box Thickness": 1,
+        "Codes.Extra codes": "",
         "Compact Mode.RadioButtonGroup": "Auto",
+        "Copy and platform.platformSize": 500,
+        "Copy and platform.platformX": -109,
+        "Copy and platform.platformY": 61,
+        "Copy and platform.platformZ": -1396,
+        "Corpse Collection.Attack Guard": 0.1,
+        "Corpse Collection.Click Retries": 2,
+        "Corpse Collection.Collection Mode": [
+            "Remote"
+        ],
+        "Corpse Collection.Linger After Click": 1.2,
+        "Corpse Collection.Stop Collect Animation": true,
+        "Corpse Collection.Wait Before Click": 0.1,
+        "Defence.blockBoss": false,
+        "Defence.blockGap": 0.8,
+        "Defence.blockHold": 1.4,
+        "ESP.ESP Enabled": false,
+        "ESP.Show Current Target": true,
+        "ESP.Show NPCs": true,
+        "Farm priorities.priorityBosses": 10,
+        "Farm priorities.priorityNpcs": 1,
+        "Farm priorities.priorityQuest": 8,
+        "Farm.Camera Lock": true,
+        "Farm.Consume Corpses": true,
+        "Farm.Farm": true,
+        "Farm.NPC Kinds": [
+            "Aogiri"
+        ],
+        "Farm.Reputation quest": true,
+        "Focus Points.Auto Allocate": false,
+        "Focus Points.Focus Stat": [
+            "Weapon"
+        ],
+        "Focus Points.Target Value": 5000,
+        "Health.Health Bar": true,
+        "Health.Health Style": [
+            "Vertical"
+        ],
+        "Health.Health Text Side": [
+            "Left"
+        ],
+        "Health.Health Width": 3,
+        "Health.Show Health Text": true,
+        "Highlights.cheeseColor": [
+            255,
+            150,
+            40,
+            255
+        ],
+        "Highlights.emergencyColor": [
+            255,
+            70,
+            90,
+            255
+        ],
+        "Highlights.emergencyFight": false,
+        "Highlights.emergencyRadius": 30,
+        "Highlights.safeColor": [
+            70,
+            200,
+            255,
+            255
+        ],
         "Interface.Auto Mask User/Display Name": true,
         "Interface.Font": [
             "rbxassetid://12187365364"
@@ -24,12 +137,156 @@
         ],
         "Interface.Top activity bar": true,
         "Interface.UI Scale": 100,
+        "Lure and route.aerialLure": true,
+        "Lure and route.cheeseRadius": 12,
+        "Lure and route.lureSpeed": 55,
+        "Lure and route.normalAfter": 3,
+        "Lure and route.reaggroTries": 3,
+        "Lure and route.relureTries": 5,
+        "Lure and route.safeSpeed": 120,
+        "Lure and route.useRoute": false,
         "Lure and route.waitAtCheese": 200,
+        "Mask & Arata.Auto Arata": false,
+        "Mask & Arata.Auto Mask": true,
+        "Mask & Arata.Cycle Arata": false,
+        "Mask & Arata.Recharge At Stamina": 10,
         "Minimize Pill.RadioButtonGroup": "Right",
+        "Moves.Boss Moves": [
+            "F"
+        ],
+        "Moves.Boss Moves#2": [
+            "F"
+        ],
+        "Moves.Boss Moves#3": [
+            "F"
+        ],
+        "Moves.Boss Moves#4": [
+            "F"
+        ],
+        "Moves.Boss Moves#5": [
+            "F"
+        ],
+        "Moves.Boss Moves#6": [
+            "F"
+        ],
+        "Moves.Boss Moves#7": [
+            "F"
+        ],
+        "Moves.NPC Moves": [
+            "Mouse1"
+        ],
+        "Moves.NPC Moves#2": [
+            "Mouse1"
+        ],
+        "Moves.NPC Moves#3": [
+            "Mouse1"
+        ],
+        "Moves.NPC Moves#4": [
+            "Mouse1"
+        ],
+        "Moves.NPC Moves#5": [
+            "Mouse1"
+        ],
+        "Moves.NPC Moves#6": [
+            "Mouse1"
+        ],
+        "Moves.NPC Moves#7": [
+            "Mouse1"
+        ],
+        "Moves.Quinque Stage": [
+            "One"
+        ],
+        "Moves.smartMoveSet": [
+            "F"
+        ],
+        "Objectives.Claim objectives": false,
+        "Objectives.Hunt objective targets": false,
+        "Performance.Quiet combat VFX": true,
+        "Performance.Reduce combat effects": true,
+        "Players.Ignore players": "",
+        "Positioning.Boss Distance": 5,
+        "Positioning.Boss Position": [
+            "Orbit"
+        ],
+        "Positioning.Distance": 5,
+        "Positioning.Follow Speed": 15,
+        "Positioning.Height Offset": 0,
+        "Positioning.NPC Position": [
+            "Behind"
+        ],
+        "Positioning.Orbit Speed": 4.5,
+        "Positioning.Tween Speed": 150,
+        "Respawn.Quick respawn": false,
+        "Server hop.Farm minutes": 120,
+        "Server hop.Hop after farming": false,
+        "Server hop.Hop when idle": false,
+        "Server hop.Idle minutes": 10,
+        "Server quality.Auto hop on bad server": false,
+        "Server quality.Max memory (MB)": 0,
+        "Server quality.Max ping (ms)": 250,
+        "Server quality.Min FPS": 30,
+        "Server quality.Min NPCs": 2,
+        "Spot editor.editorBoss": [
+            "Touka Kirishima"
+        ],
+        "Spot editor.editorSpotType": [
+            "safe"
+        ],
+        "Spot editor.previewSpots": false,
+        "Spots.Hunter coords": "",
+        "Spots.Prey coords": "",
+        "Survival.Boss Fail-Safe": false,
+        "Survival.Max Deaths": 3,
+        "Survival.Resume At %": 80,
+        "Survival.Retreat Below %": 30,
+        "Survival.Retreat when low": false,
+        "Text.Background Color": [
+            10,
+            12,
+            16,
+            255
+        ],
+        "Text.Background Transparency": 1,
+        "Text.Distance": true,
+        "Text.Name": true,
+        "Text.Text Background": true,
+        "Text.Text Color": [
+            235,
+            240,
+            255,
+            255
+        ],
+        "Tracer.Tracer Color": [
+            124,
+            196,
+            255,
+            255
+        ],
+        "Tracer.Tracer Enabled": true,
+        "Tracer.Tracer From": [
+            "Bottom"
+        ],
+        "Tracer.Tracer Thickness": 1,
+        "Tracer.Tracer Transparency": 0,
+        "Training.Auto train": true,
         "Visuals.Aurora Background": true,
         "Visuals.Aurora Transparency": 94,
         "Visuals.RadioButtonGroup": "Off",
         "Visuals.UI Volume": 100,
-        "Visuals.Wallpaper Transparency": 96
+        "Visuals.Wallpaper Transparency": 96,
+        "Webhook.Build": true,
+        "Webhook.Death Reports": false,
+        "Webhook.Deaths": true,
+        "Webhook.Enable Reports": false,
+        "Webhook.Kill Reports": false,
+        "Webhook.Kills": true,
+        "Webhook.Performance": true,
+        "Webhook.Progress": true,
+        "Webhook.Rates": true,
+        "Webhook.Rewards": true,
+        "Webhook.Session": true,
+        "Webhook.Summary Every (min)": 10,
+        "Webhook.Wallet": true,
+        "Webhook.Webhook URL": ""
     }
 }
