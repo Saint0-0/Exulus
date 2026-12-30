@@ -2,7 +2,7 @@
     "Id": "plugin:kajiri-gyakusatsu-ui-config",
     "Kind": "plugin",
     "Name": "Kajiri Gyakusatsu UI Config",
-    "Version": "1.0.1",
+    "Version": "1.0.2",
     "Author": "⚔️Saint",
     "Verified": true,
     "Description": "Kajiri's saved settings for the standalone Exulus: Gyakusatsu script (CCG side, farm, combat, mask, spots, webhooks) plus Aetheris UI with the AyuDark theme.",
