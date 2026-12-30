@@ -1,0 +1,72 @@
+{
+    "Id": "plugin:kajiri-gyakusatsu-ui-config",
+    "Kind": "plugin",
+    "Name": "Kajiri Gyakusatsu UI Config",
+    "Version": "1.0.0",
+    "Author": "⚔️Saint",
+    "Verified": true,
+    "Description": "Kajiri's saved settings for the standalone Exulus: Gyakusatsu script (CCG side, farm, combat, mask, spots, webhooks) plus Aetheris UI with the AyuDark theme.",
+    "GameIds": [
+        914010731
+    ],
+    "Target": "gyakusatsu",
+    "Config": {
+        "_theme": "AyuDark",
+        "Behaviour.Auto Refresh Plugins Every 10 Minutes": true,
+        "Behaviour.Confirm On Close": true,
+        "Behaviour.Minimize UI": "RightControl",
+        "Behaviour.Spinning Animations": true,
+        "Combat.Camera Lock": true,
+        "Combat.Gyakusatsu moves": [
+            "F"
+        ],
+        "Combat.Hop after kill or loss": true,
+        "Combat.Quinque Stage": [
+            "One"
+        ],
+        "Combat.Tween speed": 250,
+        "Compact Mode.RadioButtonGroup": "Auto",
+        "Gyakusatsu.Finder mode": false,
+        "Gyakusatsu.Gyakusatsu farm": true,
+        "Gyakusatsu.Kill notification": true,
+        "Gyakusatsu.Low-population servers": false,
+        "Gyakusatsu.Max players": 10,
+        "Interface.Auto Mask User/Display Name": true,
+        "Interface.Font": [
+            "rbxassetid://12187365364"
+        ],
+        "Interface.UI Scale": 100,
+        "Mask & Arata.Auto Arata": false,
+        "Mask & Arata.Auto Mask": true,
+        "Mask & Arata.Cycle Arata on low stamina": false,
+        "Mask & Arata.Recharge at stamina": 10,
+        "Minimize Pill.RadioButtonGroup": "Right",
+        "Performance.Quiet combat VFX": true,
+        "Performance.Reduce combat effects": true,
+        "Respawn.Quick respawn": true,
+        "Side.RadioButtonGroup": "CCG",
+        "Stand & spots.Below depth": 5,
+        "Stand & spots.Coords (x, y, z)": "-885.8, 64.7, 215.2",
+        "Stand & spots.Mode": [
+            "long"
+        ],
+        "Stand & spots.Preview spots": false,
+        "Stand & spots.Spoofed hitbox": true,
+        "Stand & spots.Spot to edit": [
+            "FRBR"
+        ],
+        "Stand & spots.Yaw (degrees)": "-90.6",
+        "Visuals.Aurora Background": true,
+        "Visuals.Aurora Transparency": 94,
+        "Visuals.RadioButtonGroup": "Off",
+        "Visuals.UI Volume": 100,
+        "Visuals.Wallpaper Transparency": 96,
+        "Webhook.Enable reports": true,
+        "Webhook.Finder reports": true,
+        "Webhook.Found reports": true,
+        "Webhook.Kill reports": true,
+        "Webhook.Loss reports": true,
+        "Webhook.Ping @everyone": false,
+        "Webhook.Webhook URL": ""
+    }
+}

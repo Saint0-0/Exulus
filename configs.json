@@ -1,12 +1,18 @@
 {
     "version":  1,
-    "updated":  "2026-12-19",
+    "updated":  "2026-12-30",
     "configs":  [
                     {
                         "file":  "plugins/kajiri.json"
                     },
                     {
                         "file":  "plugins/kajiri-ui-config.json"
+                    },
+                    {
+                        "file":  "plugins/kajiri-gyakusatsu-spots.json"
+                    },
+                    {
+                        "file":  "plugins/kajiri-gyakusatsu-ui-config.json"
                     },
                     {
                         "file":  "scripts/infinite-yield.json"

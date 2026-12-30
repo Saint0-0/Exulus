@@ -27,7 +27,7 @@ Two independent scripts. Running one does not load the other.
 
 The lean hub is the one most people want. It allies every player in the server, so two Exulus users cannot kill each other. Before the window opens, the hub asks for a Panda key. The Gyakusatsu script has no key system and none of the hub tabs; it opens straight onto the event page.
 
-The **Plugins** tab shows up after Settings when Aetheris v1.16.2 or newer is loaded. It fetches the Exulus community catalog, which currently includes **Kajiri Spots**, **Kajiri UI Config** and **Infinite Yield**.
+The **Plugins** tab shows up after Settings when Aetheris v1.16.2 or newer is loaded. It fetches the Exulus community catalog. The main hub lists **Kajiri Spots**, **Kajiri UI Config** and **Infinite Yield**; the standalone Gyakusatsu script lists **Kajiri Gyakusatsu Spots**, **Kajiri Gyakusatsu UI Config** and **Infinite Yield**.
 
 ## What is new in 0.3.62
 
