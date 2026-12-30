@@ -11,7 +11,7 @@
     ],
     "Target": "gyakusatsu",
     "Config": {
-        "_theme": "AyuDark",
+        "_theme": "Haze",
         "Behaviour.Auto Refresh Plugins Every 10 Minutes": true,
         "Behaviour.Confirm On Close": true,
         "Behaviour.Minimize UI": "RightControl",
