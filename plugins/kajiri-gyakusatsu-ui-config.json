@@ -2,7 +2,7 @@
     "Id": "plugin:kajiri-gyakusatsu-ui-config",
     "Kind": "plugin",
     "Name": "Kajiri Gyakusatsu UI Config",
-    "Version": "1.0.2",
+    "Version": "1.0.3",
     "Author": "⚔️Saint",
     "Verified": true,
     "Description": "Kajiri's saved settings for the standalone Exulus: Gyakusatsu script (CCG side, farm, combat, mask, spots, webhooks) plus Aetheris UI with the AyuDark theme.",
@@ -36,7 +36,7 @@
             "rbxassetid://12187365364"
         ],
         "Interface.UI Scale": 100,
-        "Mask & Arata.Auto Arata": false,
+        "Mask & Arata.Auto Arata": true,
         "Mask & Arata.Auto Mask": true,
         "Mask & Arata.Cycle Arata on low stamina": false,
         "Mask & Arata.Recharge at stamina": 10,

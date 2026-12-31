@@ -2,7 +2,7 @@
     "Id": "plugin:kajiri-gyakusatsu-spots",
     "Kind": "plugin",
     "Name": "Kajiri Gyakusatsu Spots",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Author": "⚔️Saint",
     "Verified": true,
     "Description": "Kajiri's FRBR, FLBL and statue long-range spots for the standalone Exulus: Gyakusatsu script.",
@@ -13,21 +13,21 @@
     "Config": {
         "Spots": {
             "FRBR": {
-                "y": 71.699996948242,
-                "x": -870.09997558594,
-                "z": 200.60000610352,
+                "y": 71.432144165039,
+                "x": -402.49951171875,
+                "z": 187.16636657715,
                 "yaw": 1.3910274138395
             },
             "FLBL": {
-                "y": 71.699996948242,
-                "x": -880.20001220703,
-                "z": 339.5,
+                "y": 71.108825683594,
+                "x": -402.50024414062,
+                "z": 359.55511474609,
                 "yaw": -1.5795229730549
             },
             "statue": {
-                "y": 71.699996948242,
-                "x": -874.09997558594,
-                "z": 265,
+                "y": 71.108825683594,
+                "x": -402.50024414062,
+                "z": 359.55511474609,
                 "yaw": 1.3124875974997
             }
         }
