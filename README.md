@@ -20,7 +20,7 @@ A Ro Ghoul automation suite.
 
 Paste the matching line into your executor and run it.
 
-**Exulus hub** — boss, NPC, quest and objective farm
+**Exulus hub** | boss, NPC, quest and objective farm
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Saint0-0/Exulus/main/dist/obfuscated/Exulus.luau"))()
