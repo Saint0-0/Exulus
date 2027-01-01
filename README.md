@@ -26,7 +26,7 @@ Paste the matching line into your executor and run it.
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Saint0-0/Exulus/main/dist/obfuscated/Exulus.luau"))()
 ```
 
-**Exulus: Gyakusatsu** — the Gyakusatsu event farm
+**Exulus: Gyakusatsu** | Gyakusatsu Farm
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/Saint0-0/Exulus/main/dist/obfuscated/Exulus-Gyakusatsu.luau"))()
@@ -76,7 +76,7 @@ The build is developed and tested on Real. Other executors should work if they e
 
 ## Saved data
 
-Everything lives in the `Exulus` folder in your executor workspace.
+All Exulus files are in the `Exulus` folder in your executor workspace.
 
 | File | Holds |
 |---|---|
