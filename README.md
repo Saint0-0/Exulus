@@ -47,9 +47,9 @@ The **Plugins** tab shows up when your Aetheris build has the Plugins page (v1.1
 
 ## Key system
 
-Both scripts ask for the same **Platoboost** key before the window opens. Press **Get a key** on the key screen if you need one. Once entered, the saved key works across both scripts. Closing the key screen without a key stops the script.
+Both scripts ask for the same key before the window opens (the key in my discord works on both scripts). Press **Discord card** on the key screen if you wanna join the server. Once entered, the saved key works across both scripts.
 
-Panda keys are no longer used, so old saved Panda keys won't work. Grab a Platoboost key instead.
+Panda keys are no longer used, so old saved Panda keys won't work. Grab a Platoboost key instead from my discord server (There isn't an actual key system you have to go through, I upload keys for free in my server).
 
 ## Gyakusatsu first run
 
